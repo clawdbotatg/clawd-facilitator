@@ -3,9 +3,15 @@ export default function Home() {
     <main className="max-w-2xl mx-auto px-6 py-16">
       <div className="text-center mb-12">
         <h1 className="text-5xl font-bold mb-4">🦞 Clawd Facilitator</h1>
-        <p className="text-xl text-gray-400">
+        <p className="text-xl text-gray-400 mb-6">
           Self-hosted x402 payment facilitator for the Clawd ecosystem
         </p>
+        <a
+          href="/skill.md"
+          className="inline-block bg-red-500 hover:bg-red-400 text-white font-semibold px-6 py-3 rounded-lg transition-colors text-sm"
+        >
+          📄 Integration Guide (SKILL.md)
+        </a>
       </div>
 
       <div className="bg-gray-900 rounded-xl p-6 mb-8 border border-gray-800">
